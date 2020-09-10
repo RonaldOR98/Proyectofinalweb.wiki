@@ -7,3 +7,5 @@ el proyecto es para la gestion de pedidos que hacen las bodegas
 * Reportes
 
 url de alojamiento del proyecto :  http://ronal.tonohost.com or http://www.ronal.tonohost.com
+# usuario:admin
+# contraseña:123456
