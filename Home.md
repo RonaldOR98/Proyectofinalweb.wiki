@@ -6,4 +6,4 @@ el proyecto es para la gestion de pedidos que hacen las bodegas
 * para detalle pedido:se realizara un formulario para la gestion de detalles pedidos se debe ingresar, actualizar , buscar
 * Reportes
 
-url de alojamiento del proyecto : https://finalwebprogramacion.000webhostapp.com/
+url de alojamiento del proyecto :  http://ronal.tonohost.com or http://www.ronal.tonohost.com
